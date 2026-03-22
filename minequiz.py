@@ -20,7 +20,7 @@ def scroll_logs(logfile):
     while True:
         line = logfile.readline()
         if not line:
-            time.sleep(0.1)
+            time.sleep(3)
             continue
         yield line
 
@@ -38,7 +38,7 @@ def main():
             pyperclip.copy(solution)
 
             keyboard.press_and_release('t')
-            time.sleep(1)
+            time.sleep(3)
             keyboard.press_and_release(
                 'ctrl+v, enter'
             )
